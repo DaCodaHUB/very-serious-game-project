@@ -4,6 +4,8 @@ A fast, physics-based beyblade arena game made for The Very Serious Juniper Dev 
 
 This project is configured for Windows and mobile (Android).
 
+Play **Blade Gamblers** on [itch.io](https://danttepov.itch.io/blade-gamblers).
+
 ## How to Play
 
 1. Start the game from the title screen.
